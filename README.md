@@ -109,8 +109,7 @@
 
 <!-- Add the generated contribution snake image here after setting up its GitHub Action -->
 
-<img src="https://raw.githubusercontent.com/astha2405/astha2405/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake animation" />
-
+![GitHub contribution snake animation](https://raw.githubusercontent.com/astha2405/Astha2405/output/github-contribution-grid-snake-dark.svg)
 </div>
 
 ---
