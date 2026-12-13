@@ -81,7 +81,7 @@
 - Planned machine learning project for predicting customer churn.
 - Exploring data preprocessing, feature engineering and model evaluation.
 
-> Project descriptions and implementation status should be updated as the projects progress.
+
 
 ---
 
